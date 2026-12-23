@@ -1,0 +1,8 @@
+DHO — Dias úteis e ausências
+
+1. Extraia todos os arquivos do ZIP em uma mesma pasta.
+2. Abra index.html no navegador (Chrome, Edge ou Firefox).
+3. Escolha o mês e ano, marque férias e abonos e salve em .dho.
+4. Para recuperar dados, use Abrir .dho.
+
+Inclui os 48 feriados de 2026 a 2028 informados e o cálculo Dias de HO. Não precisa de internet para os cálculos. O salvamento automático local depende das configurações do navegador; use o arquivo .dho para manter uma cópia.
