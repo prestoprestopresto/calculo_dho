@@ -43,7 +43,6 @@ function holidays(y,options,custom){
  if(hasPredefined(y)){
   h[key(y,1,25)]="Aniversário de São Paulo";
   h[key(y,7,9)]="Revolução Constitucionalista";
-  h[key(y,12,31)]="Véspera de Ano Novo (sem expediente)";
   for(const [md,name] of Object.entries(predefinedMovable[y]))h[y+"-"+md]=name;
  }else{
   if(options.goodFriday)h[relativeDate(y,-2)]="Paixão de Cristo";
